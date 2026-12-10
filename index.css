@@ -1,4 +1,5 @@
-*{box-sizing:border-box;margin:0;padding:0}
+    `
+    {box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#0b1020;--panel:#111a2d;--panel2:#0e1728;--text:#f4f6fb;--muted:#a6b0c2;--accent:#a7f36b;--line:rgba(255,255,255,.11);--font:'DM Sans',sans-serif;--display:'Space Grotesk',sans-serif}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.65;overflow-x:hidden}
